@@ -12,7 +12,6 @@ A Python (Streamlit) explorer and the data work behind it.
 | `app.py` | Streamlit app (initial version of the dashboard) |
 | `eol.py` | End-of-life calculations |
 | `ring.py` | Lifecycle ring visual |
-
 | `data/raw`, `data/raw_csv` | Raw CER files as downloaded and as CSV |
 | `data/clean` | Cleaned installation data by postcode |
 | `01_clean.ipynb` | documents the analysis behind |
