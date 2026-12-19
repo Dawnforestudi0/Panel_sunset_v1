@@ -28,6 +28,6 @@ A Python (Streamlit) explorer and the data work behind it.
 
 ## Dashboard (initial version)
 This is an initial version and is still being developed (map view, recommendation, guide).
-
+v2 <img width="3290" height="2006" alt="panel_sunset_screen_blurred" src="https://github.com/user-attachments/assets/8b1225f9-23d8-480e-8725-a6a6f7aa6709" />
 ## Disclosure
 This is for the Data Visualization Society (DVS) mentoring program project. My mentor, Mr S, reviewed and guided me throughout the process. I used Claude as a coding assistant, including ideation, drafting and app development. I directed and reviewed the outputs.
