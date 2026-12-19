@@ -31,4 +31,4 @@ A Python (Streamlit) explorer and the data work behind it.
 - Lifetime values are assumptions, not predictions for any individual panel
 
 ## Disclosure
-This is for the Data Visualization Society (DVS) mentoring program project. My mentor, Mr S, reviewed and guided me throughout the process. I used Claude as a coding assistant, including ideation, drafting and app development. I directed and reviewed the outputs.
+This is for the Data Visualization Society (DVS) mentoring program project (Oct - Dec 2026). My mentor, Mr S, reviewed and guided me throughout the process. I used Claude as a coding assistant, including ideation, drafting and app development. I directed and reviewed the outputs.
