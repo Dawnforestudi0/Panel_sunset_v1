@@ -27,7 +27,7 @@ A Python (Streamlit) explorer and the data work behind it.
 - Lifetime values are assumptions, not predictions for any individual panel
 
 ## Dashboard (initial version)
-This is an initial version and is still being developed.
+This is an initial version and is still being developed (map view, recommendation, guide).
 
 ## Disclosure
 This is for the Data Visualization Society (DVS) mentoring program project. My mentor, Mr S, reviewed and guided me throughout the process. I used Claude as a coding assistant, including ideation, drafting and app development. I directed and reviewed the outputs.
