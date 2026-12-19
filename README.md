@@ -1,9 +1,12 @@
 # Panel_sunset_v1
 Solar Panel End-of-Life Explorer
+Data analysis and visualisation work for the **Solar Panel End-of-Life Explorer**, built to support solar panel end-of-life (EOL) decision-making. The aim is to help QLD residents easily find the information they need to decide what to do with their solar panels.
+
+v1.
 <img width="871" height="603" alt="ver1" src="https://github.com/user-attachments/assets/17eadfef-a299-4c47-a727-33934b9ff3d0" />
 
-This is an initial version and is still being developed; v2 as below. <img width="3290" height="2006" alt="panel_sunset_screen_blurred" src="https://github.com/user-attachments/assets/8b1225f9-23d8-480e-8725-a6a6f7aa6709" />
-Data analysis and visualisation work for the **Solar Panel End-of-Life Explorer**, built to support solar panel end-of-life (EOL) decision-making. The aim is to help QLD residents easily find the information they need to decide what to do with their solar panels.
+v2 in progress (not included in this repo) 
+<img width="3290" height="2006" alt="panel_sunset_screen_blurred" src="https://github.com/user-attachments/assets/8b1225f9-23d8-480e-8725-a6a6f7aa6709" />
 
 ## What this repository contains
 A Python (Streamlit) explorer and the data work behind it.
